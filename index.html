@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Développeur & Expert Réseaux</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <nav>
+        <div class="logo">Dev<span>Net</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#experience">Parcours</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><button id="theme-toggle"><i class="fas fa-moon"></i></button></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <div class="hero-content" data-aos="zoom-in">
+            <h1>Je suis <span class="typewriter"></span></h1>
+            <p>Passionné par l'Innovation Tech, Flutter & la Cybersécurité.</p>
+            <div class="hero-badges">
+                <span class="badge"><i class="fas fa-certificate"></i> Cisco CCNA 1</span>
+                <span class="badge"><i class="fas fa-shield-alt"></i> CyberSecurity Certified</span>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <a href="#featured-project" class="btn">Découvrir AlertKuluna</a>
+        </div>
+    </header>
+
+    <section id="skills" class="section">
+        <h2 data-aos="fade-up">Mes Compétences 🛠️</h2>
+        <div class="skills-grid">
+            <div class="skill-category" data-aos="fade-up">
+                <h3><i class="fas fa-code"></i> Développement</h3>
+                <p>Python, C++, Java, JavaScript, PHP, Flutter, HTML/CSS</p>
+            </div>
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                <h3><i class="fas fa-network-wired"></i> Réseaux & Sécurité</h3>
+                <p>Architecture Réseau (CCNA 1), Analyse de menaces, SQL, Excel Avancé</p>
+            </div>
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                <h3><i class="fas fa-user-check"></i> Atouts</h3>
+                <p>Français (Courant), Anglais Technique, Autonome, Esprit d'Analyse</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured-project" class="section bg-alt">
+        <div data-aos="fade-right">
+            <h2 style="color: #e74c3c;"><i class="fas fa-bolt"></i> Projet Vedette : AlertKuluna</h2>
+            <div class="featured-card">
+                <div class="featured-info">
+                    <h3>Sécurité Urbaine & Signalement en Temps Réel</h3>
+                    <p>Une solution mobile innovante permettant aux citoyens de signaler des incidents de criminalité instantanément pour faciliter l'intervention des secours.</p>
+                    <div class="tech-stack">
+                        <span>#Flutter</span> <span>#Firebase</span> <span>#GoogleMaps</span> <span>#ImpactSocial</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <h2 data-aos="fade-up">Expériences & Stages 💼</h2>
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-left">
+                <h4>Stage CNSS - Systèmes et Réseaux</h4>
+                <p class="date">Audit Logiciel & Exploitation</p>
+                <p>Optimisation du logiciel métier et étude approfondie de l'infrastructure réseau de la CNSS.</p>
+            </div>
+            <div class="timeline-item" data-aos="fade-left" data-aos-delay="100">
+                <h4>Stage Charitas - Gestion de Projets</h4>
+                <p class="date">Analyse de Terrain & Administratif</p>
+                <p>Suivi de projets sociaux et missions de descente en orphelinats pour l'évaluation des besoins.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-alt">
+        <h2 data-aos="fade-up">Autres Réalisations 🚀</h2>
+        <div class="projects-grid" id="project-list">
+            </div>
+    </section>
+
+    <footer>
+        <p>© 2026 | Étudiant en 2ème année de Licence | Conçu avec passion</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
